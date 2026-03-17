@@ -1,16 +1,35 @@
 # myapp
 
-A new Flutter project.
+# Act 3 Drawer Rutas Nombradas en main 
 
-## Getting Started
+# Prompt AI
+Lenguaje Dart Flutter. Nivel principiante
+Drawer ( con 4 opciones)
+encabezado: imagen avatar del negocio, desde la red (poner el siguiente link: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura3.PNG), nombre empresa (Flashcards Estudio), dirección (Calle Lomas Carás 55602), teléfono(6562722740), correo(flashcards@gmail.com),
+Listile: icono (de un libro o de algo parecido), texto informativo y acción para abrir  pagina según opción de listile, (inicio, progreso, categorías, mazos, tarjetas...)
+En cada pagina una imagen centrada de 200x200 desde la red  (desde github). En cada pantalla ponle un "Bienvenido a (pantalla)" 
+ -Inicio pantalla: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura3.PNG
+-Progreso pantalla: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura2.PNG
+-Categorías pantalla: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura4.PNG
+-Mazos pantalla: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura5.PNG
+-Tarjetas pantalla: https://raw.githubusercontent.com/YaredCoss/Imagenes-para-flutter-6J-11-02-2026/refs/heads/main/Captura6.PNG
+Utilizar rutas nombradas para navegar entre paginas desde el drawer (rutas nombradas).
+Utiliza colores grises oscuros(0xFF333333) , con fondo crema (0xFFFBF8F1)
+El título de cada pantalla y el icono con las tres rayas de la barra lateral en color blanco.  
+Agrega un bottom al drawer para que el logo, encabezado, correo, calle y número no salgan pegados uno del otro y no de un error de pixeles, que tengan un espacio separado claro sin error  
 
-This project is a starting point for a Flutter application.
+# Capturas web
+![alt text](image-5.png)
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Capturas android 
+![alt text](image-7.png)
+![alt text](image-6.png)
+![alt text](image-8.png)
+![alt text](image-9.png)
+![alt text](image-10.png)
+![alt text](image-11.png)
